@@ -1,0 +1,22 @@
+NutriTrack AI - AI integration status
+
+Implemented in this update:
+- Dashboard floating camera button opens CameraScreen.
+- CameraScreen supports taking a photo and choosing an image from gallery.
+- Selected image preview is displayed.
+- Missing AI model is reported clearly; no fake calorie result is shown.
+
+Not yet implemented:
+- A trained multi-food detection model and its label file.
+- Food segmentation / portion-size estimation.
+- Nutrition database lookup and total calorie calculation.
+
+The original ZIP contained placeholder AI code returning a fixed Chicken Biryani result.
+That fake result has been removed so the app does not claim to analyse an image when it has not.
+
+Next implementation stage:
+1. Choose/train a model that detects multiple foods in one plate image.
+2. Add image preprocessing and inference.
+3. Estimate portion size (preferably with depth/reference information or user correction).
+4. Map detected foods and estimated grams to nutrition values.
+5. Sum per-item calories and show a multi-item result screen.
